@@ -15955,6 +15955,12 @@
 		(uuid "87a63a15-15da-58fe-a0ec-d1f396f98a40")
 	)
 	(junction
+		(at 337.82 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "8b1d7c2e-5a43-4f0e-9c61-2d7e4a9b3f15")
+	)
+	(junction
 		(at 424.18 166.37)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -17457,6 +17463,16 @@
 			(type default)
 		)
 		(uuid "452d1bf2-8255-5459-98b8-ed7a008c034c")
+	)
+	(wire
+		(pts
+			(xy 337.82 76.2) (xy 337.82 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4542670a-4df5-4fa5-a846-1eef6e8d117c")
 	)
 	(wire
 		(pts
@@ -19460,6 +19476,16 @@
 	)
 	(wire
 		(pts
+			(xy 335.28 76.2) (xy 337.82 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cad01250-dacf-4bb5-801c-067e57153775")
+	)
+	(wire
+		(pts
 			(xy 345.44 158.75) (xy 345.44 160.02)
 		)
 		(stroke
@@ -20060,6 +20086,26 @@
 	)
 	(wire
 		(pts
+			(xy 337.82 92.71) (xy 337.82 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f08a8242-343d-46ec-ab08-22cbb59d25c5")
+	)
+	(wire
+		(pts
+			(xy 320.04 76.2) (xy 327.66 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f0e54995-73ea-4efa-a02e-2d614ca0b5f1")
+	)
+	(wire
+		(pts
 			(xy 332.74 208.28) (xy 332.74 238.76)
 		)
 		(stroke
@@ -20642,6 +20688,17 @@
 				)
 			)
 		)
+		(property "Silk" "4514"
+			(at 299.72 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "b50f5855-dcdc-480e-99ef-c85901a14c63")
 		)
@@ -21159,6 +21216,17 @@
 				(justify left)
 			)
 		)
+		(property "Silk" "TRIAC"
+			(at 424.18 163.83 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "88317729-3f15-481d-9f61-9edfc28e0228")
 		)
@@ -21304,6 +21372,17 @@
 			)
 		)
 		(property "Description" "Wire header to the off-board sensor module Pins: 1 VCC, 2 GND, 3 SCL, 4 SDA, 5 SDO, 6 CS"
+			(at 215.9 214.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "BME680"
 			(at 215.9 214.63 0)
 			(hide yes)
 			(show_name no)
@@ -21472,6 +21551,17 @@
 			)
 		)
 		(property "Description" "Tactile push button 6 x 3.5 x 2.5 mm, 2 legs"
+			(at 256.54 238.76 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "Coll Boot"
 			(at 256.54 238.76 0)
 			(hide yes)
 			(show_name no)
@@ -22152,6 +22242,17 @@
 				)
 			)
 		)
+		(property "Silk" "WS2812B"
+			(at 510.54 190.5 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d52f51c2-139b-4a30-9066-bf382a45e444")
 		)
@@ -22303,6 +22404,17 @@
 			)
 		)
 		(property "Description" "Tactile push button 6 x 3.5 x 2.5 mm, 2 legs"
+			(at 340.36 172.72 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "Reset"
 			(at 340.36 172.72 0)
 			(hide yes)
 			(show_name no)
@@ -22892,6 +23004,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x05"
+			(at 444.5 284.48 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "ButtonsEx"
 			(at 444.5 284.48 0)
 			(hide yes)
 			(show_name no)
@@ -24678,6 +24801,17 @@
 				)
 			)
 		)
+		(property "Silk" "SPS30"
+			(at 215.9 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "478fe83a-33ef-4109-93ff-eaa5a702578e")
 		)
@@ -24769,6 +24903,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Silk" "ZC_OUT"
+			(at 419.1 147.32 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -24928,6 +25073,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left)
+			)
+		)
+		(property "Silk" "+5V"
+			(at 396.24 127 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "1"
@@ -25090,6 +25246,17 @@
 				(justify left)
 			)
 		)
+		(property "Silk" "GND"
+			(at 467.36 104.14 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "41140896-b0f5-46c6-b2c7-d5e77b711c3b")
 		)
@@ -25156,6 +25323,17 @@
 			)
 		)
 		(property "Description" "Generic connector, single row, 01x02, script generated (kicad-library-utils/schlib/autogen/connector/)"
+			(at 576.58 297.18 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "StandByEX"
 			(at 576.58 297.18 0)
 			(hide yes)
 			(show_name no)
@@ -25329,6 +25507,17 @@
 				(justify left)
 			)
 		)
+		(property "Silk" "+12V"
+			(at 345.44 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "15360cd7-28d4-5622-a135-7dfc10fe4778")
 		)
@@ -25395,6 +25584,17 @@
 			)
 		)
 		(property "Description" "12V 4-pin fan: 1 GND, 2 +12V, 3 TACH, 4 PWM"
+			(at 288.29 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "Fan Rear"
 			(at 288.29 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -25480,6 +25680,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 457.2 66.04 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "TRIAC"
 			(at 457.2 66.04 0)
 			(hide yes)
 			(show_name no)
@@ -25576,6 +25787,17 @@
 				)
 			)
 		)
+		(property "Silk" "Display I2C"
+			(at 238.76 228.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "2adb4d0a-fe8c-4e11-9b27-f2927ea9ee47")
 		)
@@ -25661,6 +25883,17 @@
 				)
 			)
 		)
+		(property "Silk" "RTC (OffTimmer)"
+			(at 238.76 195.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "80d85dd1-816d-476e-accc-25a0ac4468d1")
 		)
@@ -25736,6 +25969,17 @@
 			)
 		)
 		(property "Description" "Wire header to the off-board sensor module Pins: 1 VCC, 2 GND, 3 DO nc, 4 AO"
+			(at 396.24 180.34 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "MQ131"
 			(at 396.24 180.34 0)
 			(hide yes)
 			(show_name no)
@@ -26351,6 +26595,17 @@
 				)
 			)
 		)
+		(property "Silk" "Power"
+			(at 391.16 68.58 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "dbeedd7d-2cb3-51a7-818e-c3f6634e7bf2")
 		)
@@ -26503,6 +26758,17 @@
 			)
 		)
 		(property "Description" "Push button, normally open"
+			(at 558.8 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "StandBy"
 			(at 558.8 302.26 0)
 			(hide yes)
 			(show_name no)
@@ -26828,6 +27094,17 @@
 			)
 		)
 		(property "Description" "12V 4-pin fan: 1 GND, 2 +12V, 3 TACH, 4 PWM"
+			(at 261.62 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Silk" "Fan Front"
 			(at 261.62 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -27424,6 +27701,85 @@
 		)
 	)
 	(symbol
+		(lib_id "Device:LED")
+		(at 337.82 88.9 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "df60e8af-4840-4342-9381-6267db5be9f2")
+		(property "Reference" "D8"
+			(at 344.17 87.63 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "YELLOW"
+			(at 344.17 90.17 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "LED_THT:LED_D5.0mm"
+			(at 337.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 337.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fan 12V on (lights when relay K1 is closed)"
+			(at 337.82 88.9 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "0c5da1ff-84fd-4b00-96bd-dc4cc9953b13")
+		)
+		(pin "2"
+			(uuid "909c1099-2fea-44ba-b6a1-0758aa32a142")
+		)
+		(instances
+			(project "clearair"
+				(path "/953560a5-36cf-5251-8f8d-509802d70a69"
+					(reference "D8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
 		(lib_id "Device:R")
 		(at 400.05 54.61 0)
 		(unit 1)
@@ -27922,6 +28278,17 @@
 				(justify left)
 			)
 		)
+		(property "Silk" "Fans On/Off"
+			(at 320.04 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8ffa2779-4c90-5f90-a35c-9d792e898646")
 		)
@@ -28274,6 +28641,17 @@
 				(justify left)
 			)
 		)
+		(property "Silk" "+3V3"
+			(at 414.02 223.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "8bd6d73c-9ba4-5a25-8997-8b59bfeb6d61")
 		)
@@ -28436,6 +28814,85 @@
 			(project "clearair"
 				(path "/953560a5-36cf-5251-8f8d-509802d70a69"
 					(reference "H4")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 331.47 76.2 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fe1e58ab-e59a-4049-83c9-24ccd39d64cb")
+		(property "Reference" "R47"
+			(at 334.01 73.66 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "2.2k"
+			(at 331.47 78.74 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_THT:R_Axial_DIN0207_L6.3mm_D2.5mm_P7.62mm_Horizontal"
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Fan 12V indicator resistor, about 4.5 mA"
+			(at 331.47 76.2 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "3e52a96f-a7d3-4f54-a036-f3f4c395bf24")
+		)
+		(pin "2"
+			(uuid "9043b57e-89dd-4c2b-bf60-6b09802d0317")
+		)
+		(instances
+			(project "clearair"
+				(path "/953560a5-36cf-5251-8f8d-509802d70a69"
+					(reference "R47")
 					(unit 1)
 				)
 			)

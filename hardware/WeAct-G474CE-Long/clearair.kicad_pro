@@ -851,5 +851,24 @@
       "version": 0
     },
     "tuning_profiles_impedance_geometric": []
+  },
+  "kicad_routing_tools": {
+    "fab_floor_origin": {
+      "min_hole_clearance": 0.2,
+      "min_through_hole_diameter": 0.3,
+      "min_track_width": 0.1,
+      "min_via_annular_width": 0.1,
+      "min_via_diameter": 0.5
+    },
+    "records_rev": 6,
+    "repo_rules": {
+      "min_via_drill": 0.3
+    },
+    "power_widths": {
+      "GND": 0.3,
+      "+3V3": 0.3,
+      "+12V": 0.3,
+      "+5V": 0.3
+    }
   }
 }
