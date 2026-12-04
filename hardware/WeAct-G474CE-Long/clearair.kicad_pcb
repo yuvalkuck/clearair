@@ -698,7 +698,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R19"
-			(at 3.81 0 0)
+			(at 3.81 0 90)
 			(layer "F.SilkS")
 			(uuid "100bbaf6-9530-4c5b-97bd-e1bb1fdf0f37")
 			(effects
@@ -1630,7 +1630,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R21"
-			(at 3.81 0 0)
+			(at 3.81 0 90)
 			(layer "F.SilkS")
 			(uuid "9a63ddfb-6423-4276-92b6-12d651f7e747")
 			(effects
@@ -3508,7 +3508,7 @@
 			)
 		)
 		(property "Silk" "Fans On/Off"
-			(at -3.05 0.05 90)
+			(at 0.15 7.25 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "205243ea-4b15-4704-80cf-399d0b4b5da4")
@@ -4821,7 +4821,7 @@
 		(descr "Through hole straight pin header, 1x04, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x04 2.54mm single row")
 		(property "Reference" "J5"
-			(at 2.75 3.82 90)
+			(at 2.75 5.55 90)
 			(layer "F.SilkS")
 			(uuid "59578505-69ec-461b-bd65-fc8cc05ea3d6")
 			(effects
@@ -6299,7 +6299,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R20"
-			(at 3.81 0 0)
+			(at 3.81 0 90)
 			(layer "F.SilkS")
 			(uuid "ea01cc6e-7258-4cc9-9deb-e6cb6fd3ffa0")
 			(effects
@@ -7729,7 +7729,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R47"
-			(at 3.81 -2.37 0)
+			(at 3.81 -0.1 0)
 			(layer "F.SilkS")
 			(uuid "da9f285b-0fa8-4db6-b81e-507131f8786c")
 			(effects
@@ -8617,7 +8617,7 @@
 			)
 		)
 		(property "Silk" "SPS30"
-			(at 0 0 0)
+			(at 2.6 0.92 90)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "220dbf34-586a-4e21-b514-3382052195ed")
@@ -9055,7 +9055,7 @@
 		(descr "Through hole straight pin header, 1x06, 2.54mm pitch, single row")
 		(tags "Through hole pin header THT 1x06 2.54mm single row")
 		(property "Reference" "J4"
-			(at 2.55 6.45 90)
+			(at 2.55 8.18 90)
 			(layer "F.SilkS")
 			(uuid "d95e2310-f3aa-4883-b57b-62cc2c4c747f")
 			(effects
@@ -9552,7 +9552,7 @@
 		(descr "Resistor, Axial_DIN0207 series, Axial, Horizontal, pin pitch=7.62mm, 0.25W = 1/4W, length*diameter=6.3*2.5mm^2, http://cdn-reichelt.de/documents/datenblatt/B400/1_4W%23YAG.pdf")
 		(tags "Resistor Axial_DIN0207 series Axial Horizontal pin pitch 7.62mm 0.25W = 1/4W length 6.3mm diameter 2.5mm")
 		(property "Reference" "R22"
-			(at 3.81 0 0)
+			(at 3.81 0 90)
 			(layer "F.SilkS")
 			(uuid "f21bead0-764d-4a22-abb2-bf3ff7ef812a")
 			(effects
@@ -16854,7 +16854,7 @@
 		(property "Reference" "K1"
 			(at 3.65 2.75 180)
 			(layer "F.SilkS")
-			(uuid "05bc1b2d-74d8-4faa-ad3d-be38a4c7becd")
+			(uuid "bff14354-167d-4a60-8531-0aa230a2e156")
 			(effects
 				(font
 					(size 1 1)
@@ -16865,7 +16865,7 @@
 		(property "Value" "ALDP112"
 			(at 9.25 7.5 90)
 			(layer "F.Fab")
-			(uuid "a621e493-2199-44b7-bb34-eabca6ed0ac5")
+			(uuid "cbce63e2-5eaf-41df-8d3c-f16b3a4deee7")
 			(effects
 				(font
 					(size 1 1)
@@ -16877,7 +16877,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "3b7156af-2d8e-4059-818e-ea73d260eab1")
+			(uuid "df22a051-8981-4722-8ec3-4ab15d155f39")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -16888,7 +16888,7 @@
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
-			(uuid "a39a88af-a1ce-4ef8-98b0-8d3524f18f7e")
+			(uuid "1c21154a-b853-4890-aa25-c87711762b1c")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -20285,6 +20285,18 @@
 		(fill no)
 		(layer "Edge.Cuts")
 		(uuid "8743f46f-a297-40fc-8406-5a3f67bb9de2")
+	)
+	(gr_text "ClearAir 1.1"
+		(at 114 116.6 0)
+		(layer "F.SilkS")
+		(uuid "16c33b8a-b878-41cc-b119-bacb8abc5ef1")
+		(effects
+			(font
+				(size 1 1)
+				(thickness 0.15)
+			)
+			(justify bottom)
+		)
 	)
 	(segment
 		(start 169.6 98)
