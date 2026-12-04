@@ -34,7 +34,7 @@ constexpr TickType_t LED_ERROR = 100;
 
 uint8_t g_pcfReg[16];
 bool g_i2cFails = false;
-GPIO_PinState g_bootKey = GPIO_PIN_RESET;
+GPIO_PinState g_bootKey = GPIO_PIN_SET;
 
 HAL_StatusTypeDef pcfRead(I2C_HandleTypeDef*, uint16_t dev, uint16_t mem, uint16_t, uint8_t* data, uint16_t size,
                           uint32_t) {
@@ -76,7 +76,7 @@ protected:
         g_pcfReg[11] = bcd(5) | 0x80;
         g_pcfReg[12] = 2 | 0x80;
         g_i2cFails = false;
-        g_bootKey = GPIO_PIN_RESET;
+        g_bootKey = GPIO_PIN_SET;
         HAL_I2C_Mem_Read_fake.custom_fake = pcfRead;
         HAL_I2C_Mem_Write_fake.custom_fake = pcfWrite;
         HAL_GPIO_ReadPin_fake.custom_fake = readPin;
@@ -169,7 +169,7 @@ TEST_F(CppMainDeep, RecentlyAliveRtcGivesAWarmBoot) {
 }
 
 TEST_F(CppMainDeep, HeldBootKeyForcesAColdBoot) {
-    g_bootKey = GPIO_PIN_SET;
+    g_bootKey = GPIO_PIN_RESET;
     ASSERT_EQ(startUp(), LED_OK);
     EXPECT_TRUE(taskRtc.isColdBoot());
 }

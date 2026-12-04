@@ -48,7 +48,7 @@ extern "C" [[noreturn]] void appStartDefaultTask(void* argument) {
     taskRtc.setup(rtcTaskHandle, SensorEventsHandle);
     //
     uint8_t elementReady = ElementReady::Invalid;
-    bool coldButton = HAL_GPIO_ReadPin(BOOT_MODE_GPIO_Port, BOOT_MODE_Pin) == GPIO_PIN_SET;
+    bool coldButton = HAL_GPIO_ReadPin(BOOT_MODE_GPIO_Port, BOOT_MODE_Pin) == GPIO_PIN_RESET;
     auto leep = LED_INDICATE_OK;
     // RTC first: its offline time decides the MQ131 / MiCS-4514 warm-up
     auto rc = taskRtc.configure(&hi2c2, coldButton);
