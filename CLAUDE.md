@@ -31,6 +31,14 @@ cmake --build build/UnitTest --target unittests     # builds every test executab
 cd build/UnitTest/utest && ctest                    # all; ctest -R Smoke / -R Deep for one kind
 ```
 
+## Bench test status
+
+The test plan is `doc/test_plan.md`. Results and the board revision notes are in `doc/test_results_1.0.md`: record new results there, not here. State on 2026-12-04:
+
+- ClearAir 1.0 failed: the WeAct symbol top row was wrong (PCB nets shifted by one pin, worked around with a top-row converter) and wrong resistors were fitted (`R34`, `R35`).
+- On ClearAir 1.1 testing, stages C and D mostly pass. Open: the RTC does not answer on `I2C2` (the board LED blinks fast), D9 tach voltage, D12 heat, parts of stage E, and stages F to I.
+- The 80 mm fans, relay and buzzer were exercised over SWD only: there is still no firmware for the fans or relay.
+
 ## Hardware schematic
 
 The wiring schematic is `hardware/WeAct-G474CE-Long/clearair.kicad_sch` (KiCad 10, A2 sheet). `hardware/Nuclio-F466RE/clearair.kicad_sch` is the old NUCLEO-F446RE schematic, kept for reference: do not edit it. The WeAct board and sensor-module symbols come from the user's global KiCad libraries (`FullModules`, `UvLibrary`); copies are embedded in the schematic. Project-only symbols live in `hardware/WeAct-G474CE-Long/clearair.kicad_sym` (library `clearair`, listed in the project `sym-lib-table`). When you mention a pin, give the G474 pin. Every pin is wired with drawn lines: do not replace wires with label-only nets. When a pin assignment changes in `clear-air.ioc`, update the schematic, the pin table in `doc/pin_plan_g474.md`, and the README power budget (Power & Logic Integration → Power Budget) together.

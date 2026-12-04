@@ -36,6 +36,8 @@ Bench test plan for the WeAct G474CE Long carrier board (`hardware/WeAct-G474CE-
 
 Fill in the "Measured" and "Pass" columns while you test.
 
+Recorded results: [Test Results 1.0](test_results_1.0.md).
+
 ## Stage A: unpowered checks
 
 No supply, no modules, no USB. Meter in Ω or continuity mode.
